@@ -1,0 +1,72 @@
+.parent{
+    position: relative;
+    background-color: pink;
+    height: 700px;
+    width: 500px;
+}  
+    .box{
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    top: 10px;
+    right: 10px;
+    z-index: 1;
+
+}
+.one{
+    top: 10px;
+    right: 10px;
+    background-color: rgb(241, 24, 60);
+    height: 150px;
+    width: 150px;
+    z-index: 0;
+}
+.two{
+    top: 10px;
+    right: 10px;
+    background-color: rgb(69, 222, 102);
+    height: 150px;
+    width: 150px;
+    z-index: 40;
+}
+.three{
+    top: 10px;
+    right: 10px;
+    background-color: rgb(73, 117, 219);
+    height: 150px;
+    width: 150px;
+    z-index: 80;
+}
+
+.sec{
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    .second{
+    background-color: rgb(69, 222, 102);
+    height: 150px;
+    width: 400px;
+    }
+}
+.thrid{
+    padding: 10px;
+    display: flex;
+    justify-content:space-between;
+
+    .third1{
+    background-color: brown;
+    height: 150px;
+    width: 400px;
+    }
+}
+.four{
+    padding:10px;
+    display: flex;
+    justify-content: space-around;
+
+    .fourth{
+        background-color: blue;
+        height: 150px;
+        width: 400px;
+    }
+}
